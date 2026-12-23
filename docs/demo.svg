@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 237" width="860" height="237" role="img" aria-label="The watcher measures how hard the iCloud sync programs are working: first a quiet Mac, then the same Mac with a stand-in program named bird kept busy, which raises an alert." data-look="1.15 6.75 7.95 13.55 14.31 19.20">
+<title>icloud-integrity-af</title>
+<style>text{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#dfe5ee}.l{font:600 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1b2130}
+.h{font:600 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b97a9}.p{fill:#6fd08c}.c{fill:#fff}.s{opacity:0}.m{opacity:.36}.a{animation:a 19.95s ease-in-out infinite}
+@keyframes s0{0%,2.01%{opacity:0}2.76%,34.34%{opacity:1}35.34%,100%{opacity:0}}
+@keyframes o0{0%,9.02%{opacity:0}9.77%,100%{opacity:1}}
+@keyframes w0{0%,2.51%{width:0}8.52%,100%{width:458px}}
+.s0{animation:s0 19.95s linear infinite}.o0{animation:o0 19.95s linear infinite}.w0{animation:w0 19.95s linear infinite}
+@keyframes h00{0%,13.03%{opacity:0}14.29%,100%{opacity:.36}}.h00{animation:h00 19.95s linear infinite}
+@keyframes h01{0%,20.55%{opacity:0}21.80%,100%{opacity:.36}}.h01{animation:h01 19.95s linear infinite}
+@keyframes s1{0%,36.09%{opacity:0}36.84%,68.42%{opacity:1}69.42%,100%{opacity:0}}
+@keyframes o1{0%,43.11%{opacity:0}43.86%,100%{opacity:1}}
+@keyframes w1{0%,36.59%{width:0}42.61%,100%{width:529px}}
+.s1{animation:s1 19.95s linear infinite}.o1{animation:o1 19.95s linear infinite}.w1{animation:w1 19.95s linear infinite}
+@keyframes h10{0%,47.12%{opacity:0}48.37%,100%{opacity:.36}}.h10{animation:h10 19.95s linear infinite}
+@keyframes h11{0%,54.64%{opacity:0}55.89%,100%{opacity:.36}}.h11{animation:h11 19.95s linear infinite}
+@keyframes s2{0%,70.18%{opacity:0}70.93%,96.74%{opacity:1}97.74%,100%{opacity:0}}
+@keyframes o2{0%,72.78%{opacity:0}73.53%,100%{opacity:1}}
+@keyframes w2{0%,70.68%{width:0}72.28%,100%{width:121px}}
+.s2{animation:s2 19.95s linear infinite}.o2{animation:o2 19.95s linear infinite}.w2{animation:w2 19.95s linear infinite}
+@keyframes h20{0%,76.79%{opacity:0}78.05%,100%{opacity:.36}}.h20{animation:h20 19.95s linear infinite}
+@keyframes h21{0%,84.31%{opacity:0}85.56%,100%{opacity:.36}}.h21{animation:h21 19.95s linear infinite}
+@keyframes a{0.00%{transform:translate(770px,177px)}10.03%{transform:translate(770px,177px)}13.53%{transform:translate(247px,110px)}17.54%{transform:translate(247px,110px)}21.05%{transform:translate(75px,186px)}34.34%{transform:translate(75px,186px)}44.11%{transform:translate(75px,186px)}47.62%{transform:translate(380px,186px)}51.63%{transform:translate(380px,186px)}55.14%{transform:translate(75px,186px)}68.42%{transform:translate(75px,186px)}73.78%{transform:translate(75px,186px)}77.29%{transform:translate(216px,110px)}81.30%{transform:translate(216px,110px)}84.81%{transform:translate(216px,129px)}96.74%{transform:translate(216px,129px)}100.00%{transform:translate(770px,177px)}}
+@keyframes b{0%{width:0}100%{width:860px}}.b{animation:b 19.95s linear infinite}
+@media (prefers-reduced-motion:reduce){.s,.s *,.a,.b{animation:none}.s0{opacity:1}.a,.b{opacity:0}}</style>
+<clipPath id="r"><rect width="860" height="237" rx="12"/></clipPath>
+<g clip-path="url(#r)"><rect width="860" height="237" fill="#161b26"/><rect class="b" y="234" height="3" width="860" fill="#f5b83d" opacity=".55"/></g>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<text x="430.0" y="22" text-anchor="middle" class="h">icloud-integrity-af</text>
+<g class="s s0"><rect x="22" y="40" width="285" height="25" rx="12.5" fill="#f5b83d"/><text x="164.5" y="57" text-anchor="middle" class="l">A quiet Mac: nothing to worry about</text>
+<clipPath id="c0"><rect class="w0" x="37.7" y="68" height="20" width="458"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c0)" xml:space="preserve" textLength="454.1">python3 icloud_churn_watch.py --no-gate --config quick.ini</text><g class="o0">
+<rect class="m h00" x="105.6" y="94.6" width="145.9" height="19" rx="4" fill="#28c840"/>
+<rect class="m h01" x="19.5" y="170.6" width="59.8" height="19" rx="4" fill="#28c840"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="422.8">  09:50:23 bird+fileproviderd  11.6% pids=[552, 51121]</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="422.8">  09:50:25 bird+fileproviderd   0.0% pids=[552, 51121]</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="422.8">  09:50:27 bird+fileproviderd   0.0% pids=[552, 51121]</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="422.8">  09:50:29 bird+fileproviderd   0.0% pids=[552, 51121]</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="516.8">[CLEAN] drive=not-checked samples=4 peak=11.6% mean=2.9% alert&gt;60%</text></g></g>
+<g class="s s1"><rect x="22" y="40" width="270" height="25" rx="12.5" fill="#f5b83d"/><text x="157.1" y="57" text-anchor="middle" class="l">A busy stand-in for iCloud: alert</text>
+<clipPath id="c1"><rect class="w1" x="37.7" y="68" height="20" width="529"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c1)" xml:space="preserve" textLength="524.6">./bird &amp; python3 icloud_churn_watch.py --no-gate --config quick.ini</text><g class="o1">
+<rect class="m h10" x="301.4" y="170.6" width="83.3" height="19" rx="4" fill="#ff5f57"/>
+<rect class="m h11" x="19.5" y="170.6" width="59.8" height="19" rx="4" fill="#ff5f57"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="477.6">  09:50:32 bird+fileproviderd  78.3% pids=[552, 16286, 51121]</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="477.6">  09:50:34 bird+fileproviderd  92.6% pids=[552, 16286, 51121]</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="477.6">  09:50:36 bird+fileproviderd  83.9% pids=[552, 16286, 51121]</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="477.6">  09:50:38 bird+fileproviderd  93.3% pids=[552, 16286, 51121]</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="524.6">[ALERT] drive=not-checked samples=4 peak=93.3% mean=87.0% alert&gt;60%</text></g></g>
+<g class="s s2"><rect x="22" y="40" width="278" height="25" rx="12.5" fill="#f5b83d"/><text x="160.8" y="57" text-anchor="middle" class="l">Every check is kept, with its time</text>
+<clipPath id="c2"><rect class="w2" x="37.7" y="68" height="20" width="121"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c2)" xml:space="preserve" textLength="117.5">cat ~/watch.log</text><g class="o2">
+<rect class="m h20" x="176.1" y="94.6" width="44.1" height="19" rx="4" fill="#f5b83d"/>
+<rect class="m h21" x="176.1" y="113.6" width="44.1" height="19" rx="4" fill="#f5b83d"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="657.7">2026-12-23T09:50:29 CLEAN drive=not-checked samples=4 peak=11.6% mean=2.9% alert&gt;60%</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="665.5">2026-12-23T09:50:38 ALERT drive=not-checked samples=4 peak=93.3% mean=87.0% alert&gt;60%</text></g></g>
+<g class="a"><path d="M0 0 L0 19 L5 14.6 L8.6 22.4 L12 20.9 L8.5 13.3 L15 13 Z" fill="#f5b83d" stroke="#1b2130" stroke-width="1.4"/></g>
+</svg>

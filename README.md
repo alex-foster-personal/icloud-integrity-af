@@ -4,6 +4,8 @@ Measures how much CPU the iCloud Drive daemons (`bird` and `fileproviderd`) use 
 
 Started Mon 14 Sep 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![The watcher measures how hard the iCloud sync programs are working: first a quiet Mac, then the same Mac with a stand-in program named bird kept busy, which raises an alert.](docs/demo.svg)
+
 ## Requirements
 
 - macOS
